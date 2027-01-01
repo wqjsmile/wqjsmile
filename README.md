@@ -1,3 +1,5 @@
+<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/eacc12eb-c190-4593-bc63-a3dceebe096e" />
+
 # Hello, I'm `wqjsmile`
 
 ### Engineer · Builder · Curious Mind
