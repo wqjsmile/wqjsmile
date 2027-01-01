@@ -1,10 +1,10 @@
-# Hello, I'm `wqjsmile` 
+# Hello, I'm `wqjsmile`
 
 ### Engineer · Builder · Curious Mind
 
 A developer who enjoys building useful things, exploring new technologies, and understanding the world beyond code.
 
-我是一名开发工程师，目前主要从事后端开发与跨境支付相关系统建设。
+一名开发工程师er，目前主要从事后端开发与跨境支付相关系统建设。
 
 我喜欢把想法变成真正可用的产品，也喜欢探索技术之外的世界。从软件工程、AI 应用，到经济学、心理学与认知科学。
 
@@ -24,29 +24,44 @@ A developer who enjoys building useful things, exploring new technologies, and u
 
 ---
 
+## Tech Stack · 技术栈
+
+**Languages & Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Web & Development Tools**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+
+---
+
 ## Selected Projects · 项目
 
-### DuoAImon
+### [DuoAImon](https://github.com/wqjsmile/DuoAImon)
 
 **Android · WebView · Native Integration**
 
-一个面向 Android 的轻量应用壳，将 AIHOT 网站包装成Android应用，探索 Web 内容与原生 Android 能力的结合。
+一个面向 Android 的轻量应用壳，将 AIHOT 网站包装成 Android 应用，探索 Web 内容与原生 Android 能力的结合。
 
-An Android application exploring the integration of web experiences with native capabilities.
+An Android application that brings the AIHOT website into a native Android experience, exploring the integration of web content and native capabilities.
 
-[View Repository →](https://github.com/wqjsmile/DuoAImon)
-
-### DomCross Chrome Extension V3
+### [DomCross Chrome Extension V3](https://github.com/wqjsmile/DomCross-Chrome-Extension-V3)
 
 **Chrome Extension · JavaScript · Manifest V3**
 
-一个对 Domecross V2浏览器扩展的升级 V3项目， 完美兼容 Chrome V3 标准，并能提供指定节点代理访问服务。
+一个基于 Domecross V2 浏览器扩展升级的 Manifest V3 项目，适配 Chrome 扩展新规范，并提供指定节点的代理访问服务。
 
-A browser extension project exploring Manifest V3, service workers, and Chrome APIs.
+A browser extension upgraded from Domecross V2 to Manifest V3, with support for Chrome extension APIs and proxy access through designated nodes.
 
-[View Repository →](https://github.com/wqjsmile/DomCross-Chrome-Extension-V3)
-
-### Learning Notes
+### Learning Notes · 学习笔记
 
 **Java · Computer Science · Research**
 
