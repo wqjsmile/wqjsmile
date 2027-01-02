@@ -63,6 +63,14 @@ An Android application that brings the AIHOT website into a native Android exper
 
 A browser extension upgraded from Domecross V2 to Manifest V3, with support for Chrome extension APIs and proxy access through designated nodes.
 
+### [word-collector · 我爱记单词](https://github.com/wqjsmile/word-collector)
+
+**Chrome Extension · TypeScript · WXT · LLM** · [Chrome Web Store](https://chromewebstore.google.com/detail/%E6%88%91%E7%88%B1%E8%AE%B0%E5%8D%95%E8%AF%8D/mbakpfhpdhnfheomhfmkjfbjkahllllg)
+
+一个已在 Chrome 应用商店上架的英语词汇学习扩展：在真实英文阅读中选词收纳，结合 LLM 提供多义项释义与词根词缀解析，并基于复习热度做间隔复习。
+
+A Chrome Web Store-listed vocabulary extension that collects unfamiliar words while reading, enriches them with LLM-powered definitions and word roots, and supports spaced review based on learning heat.
+
 ### Learning Notes · 学习笔记
 
 **Java · Computer Science · Research**
